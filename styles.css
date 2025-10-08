@@ -1,0 +1,113 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 100vw;
+    min-height: 100vh;
+    background-image: url(./images/bg-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-color: hsl(257, 40%, 49%);
+    font-family: 'Open Sans',sans-serif;
+    font-size: 14px;
+}
+main {
+    max-width: 1440px;
+    width: 100%;
+    padding: 30px 60px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.logo img {
+    transform: scale(0.8);
+    margin-left: -23px;
+}
+.content {
+    display: flex;
+    justify-content: flex-start;
+    gap: 45px;
+    margin-top: 68px;
+}
+.community {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 14px;
+    color: white;
+}
+.community h1 {
+    font-size: 41px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.community p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+.community a {
+    text-decoration: none;
+    display: inline-block;
+    width: 178px;
+    height: 44px;
+    background-color: white;
+    border-radius: 20px / 50%;
+    color: hsl(257, 40%, 49%);
+    text-align: center;
+    padding-top: 14px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+.community a:active {
+    background-color: hsl(300, 69%, 71%);
+}
+.icon {
+    margin-top: -20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+.icon i {
+    font-size: 20px;
+    color: white;
+    padding: 5px;
+    border: 1px solid white;
+    border-radius: 50%;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+.icon i:active {
+    color: hsl(300, 69%, 71%);
+    border-color: hsl(300, 69%, 71%);
+}
+@media screen and (max-width:375px) {
+    body {
+        background-image: url(./images/bg-mobile.svg);
+    }
+    main {
+        padding: 30px;
+    }
+    .content {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-content: center;
+    }
+    .content img {
+        width: 100%;
+    }
+    .community h1 {
+        font-size: 26px;
+        text-align: center;
+    }
+    .community p {
+        font-size: 15px;
+        text-align: center;
+    }
+    .community a {
+        transform: translate(30%);
+    } 
+    .icon {
+        margin-top: 30px;
+        justify-content: center;
+    }
+}
